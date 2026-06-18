@@ -1,0 +1,14 @@
+text,label
+"refund failed and payment was charged twice",billing
+"invoice amount is wrong please correct it",billing
+"card payment cannot be completed",billing
+"please send receipt for my last order",billing
+"app crashes when opening project",technical
+"login page returns an unknown error",technical
+"export button freezes after update",technical
+"installation failed on windows machine",technical
+"how can I change account email",account
+"please reset my password",account
+"delete my old user profile",account
+"enable two factor authentication",account
+
